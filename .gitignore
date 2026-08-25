@@ -1,0 +1,5 @@
+node_modules
+.venv
+.next
+.env*
+!.env.example
