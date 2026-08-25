@@ -97,7 +97,14 @@ src/app/                 React/Tailwind demo UI
 supabase/                schema, RLS policy, 50-node seed
 docs/architecture.md     design decisions and demo Q&A
 docs/runbook.md          full operating runbook
+data_sources.md          seed provenance and clinical-data disclaimer
 ```
+
+## Submission documentation
+
+- [Architecture decisions](docs/architecture.md)
+- [Runbook](docs/runbook.md)
+- [Clinical data sources and fixture provenance](data_sources.md)
 
 ## Current fixture outcomes
 
